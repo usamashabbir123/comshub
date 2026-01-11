@@ -185,7 +185,7 @@ export default function Home() {
               transition={{ delay: idx * 0.1 }}
               className="relative p-10 rounded-[2.5rem] glass-card hover:bg-white/10 dark:hover:bg-slate-800/80 transition-all duration-500 group"
             >
-              <div className="text-7xl font-black text-primary-500/10 absolute top-6 right-8 leading-none group-hover:text-primary-500/20 transition-colors">
+              <div className="text-7xl font-black text-primary-500/20 absolute top-6 right-8 leading-none group-hover:text-primary-500/30 transition-colors">
                 {item.step}
               </div>
               <h3 className="text-2xl font-bold text-secondary-950 dark:text-white mb-4 relative z-10 group-hover:text-primary-600 transition-colors">
@@ -223,7 +223,7 @@ export default function Home() {
                   { label: "VoIP & RTC", items: ["FreeSWITCH", "FusionPBX", "WebRTC"] }
                 ].map((group, idx) => (
                   <div key={idx}>
-                    <h4 className="text-primary-500 font-bold uppercase tracking-widest text-xs mb-6 border-l-2 border-primary-500 pl-4">{group.label}</h4>
+                    <h4 className="text-primary-500 font-bold uppercase tracking-widest text-sm mb-6 border-l-2 border-primary-500 pl-4">{group.label}</h4>
                     <ul className="space-y-4">
                       {group.items.map((item, i) => (
                         <li key={i} className="text-secondary-300 text-lg flex items-center gap-3 hover:text-white transition-colors cursor-default group/item">
@@ -292,11 +292,13 @@ export default function Home() {
               Join visionary companies building the future with DigitalCommsHub. Experience digital engineering at its finest.
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
-              <Button size="lg" className="bg-white text-primary-600 hover:bg-primary-50 shadow-2xl h-16 px-12 text-lg font-bold border-none">
-                Start Your Project
-                <ArrowRight size={22} />
-              </Button>
-              <Link href="/contact">
+              <Link href="#contact">
+                <Button size="lg" className="bg-white text-primary-600 hover:bg-primary-50 shadow-2xl h-16 px-12 text-lg font-bold border-none">
+                  Start Your Project
+                  <ArrowRight size={22} />
+                </Button>
+              </Link>
+              <Link href="#contact">
                 <Button variant="glass" size="lg" className="backdrop-blur-2xl border-white/30 h-16 px-12 text-lg font-bold text-white hover:bg-white/10">
                   Contact Sales
                 </Button>

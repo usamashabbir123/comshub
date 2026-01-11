@@ -5,7 +5,6 @@
 :root {
   --background: #ffffff;
   --foreground: #0f172a;
-  --font-inter: 'Inter', sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -18,9 +17,20 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: var(--font-inter);
+  font-family: var(--font-inter), ui-sans-serif, system-ui;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-outfit), var(--font-inter), ui-sans-serif;
+  text-wrap: balance;
+  font-weight: 900;
 }
 
 @layer utilities {

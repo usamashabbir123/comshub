@@ -7,7 +7,7 @@ export default function Footer() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                     <div className="col-span-1 md:col-span-1">
-                        <h3 className="text-2xl font-bold bg-gradient-to-r from-primary-400 to-primary-200 bg-clip-text text-transparent mb-4">
+                        <h3 className="text-2xl font-bold bg-gradient-to-r from-primary-600 to-primary-400 bg-clip-text text-transparent mb-4">
                             DigitalCommsHub
                         </h3>
                         <p className="text-secondary-400 leading-relaxed">
@@ -59,7 +59,7 @@ export default function Footer() {
                         <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>
                     </div>
                 </div>
-                <p className="text-center text-secondary-600 text-xs mt-8 opacity-40">
+                <p className="text-center text-secondary-600 text-xs mt-8 opacity-60">
                     Disclaimer: This website is a portfolio and demonstration platform created to showcase technical capabilities and services only.
                 </p>
             </div>

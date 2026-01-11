@@ -1,5 +1,6 @@
 "use client";
 
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Button } from './Button';
 import { ArrowRight, Sparkles } from 'lucide-react';
@@ -28,7 +29,7 @@ export default function Hero() {
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.7, delay: 0.1 }}
-                            className="text-6xl md:text-8xl font-black tracking-tight text-secondary-950 dark:text-white mb-8 leading-[1.1]"
+                            className="text-6xl md:text-8xl font-black tracking-tight text-secondary-950 dark:text-white mb-8 leading-tight"
                         >
                             Build <br />
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-indigo-500">Better</span> <br />
@@ -39,7 +40,7 @@ export default function Hero() {
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: 0.3 }}
-                            className="text-xl md:text-2xl text-secondary-600 dark:text-secondary-400 mb-12 leading-relaxed max-w-xl"
+                            className="text-xl md:text-2xl text-secondary-900/80 dark:text-secondary-400 mb-12 leading-relaxed max-w-xl font-medium"
                         >
                             We deliver cutting-edge VoIP, AI chatbots, and full-stack web solutions to elevate your business communication.
                         </motion.p>
@@ -50,13 +51,17 @@ export default function Hero() {
                             transition={{ duration: 0.5, delay: 0.4 }}
                             className="flex flex-wrap gap-6"
                         >
-                            <Button size="lg" className="group h-16 px-10 text-lg">
-                                Get Started
-                                <ArrowRight size={22} className="group-hover:translate-x-2 transition-transform duration-300" />
-                            </Button>
-                            <Button variant="outline" size="lg" className="h-16 px-10 text-lg border-secondary-200 dark:border-slate-800">
-                                View Services
-                            </Button>
+                            <Link href="#contact">
+                                <Button size="lg" className="group h-16 px-10 text-lg">
+                                    Get Started
+                                    <ArrowRight size={22} className="group-hover:translate-x-2 transition-transform duration-300" />
+                                </Button>
+                            </Link>
+                            <Link href="#services">
+                                <Button variant="outline" size="lg" className="h-16 px-10 text-lg border-secondary-200 dark:border-slate-800">
+                                    View Services
+                                </Button>
+                            </Link>
                         </motion.div>
                     </div>
 

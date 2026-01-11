@@ -35,7 +35,7 @@ export default function Navbar() {
         >
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center justify-between h-20">
-                    <Link href="/" className="text-2xl font-bold bg-gradient-to-r from-primary-600 to-primary-400 bg-clip-text text-transparent">
+                    <Link href="/" className="text-2xl font-bold font-heading bg-gradient-to-r from-primary-600 to-primary-400 bg-clip-text text-transparent">
                         DigitalCommsHub
                     </Link>
 
@@ -50,7 +50,7 @@ export default function Navbar() {
                             </Link>
                         ))}
                         <Link
-                            href="/started"
+                            href="#contact"
                             className="px-6 py-2.5 rounded-full bg-primary-600 text-white font-medium hover:bg-primary-700 transition-all shadow-lg hover:shadow-primary-500/25"
                         >
                             Get Started
@@ -86,7 +86,7 @@ export default function Navbar() {
                                 </Link>
                             ))}
                             <Link
-                                href="/started"
+                                href="#contact"
                                 className="block w-full text-center py-3 rounded-xl bg-primary-600 text-white font-medium hover:bg-primary-700 transition-all"
                                 onClick={() => setMobileMenuOpen(false)}
                             >
